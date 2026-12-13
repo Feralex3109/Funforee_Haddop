@@ -1,0 +1,76 @@
+﻿ID_Registro,Fecha_Solicitud,Tipo_Poblacion,Programa_Apoyo,Tiempo_Respuesta_Dias,Estado_Documento,Respaldo_Nube,Acceso_Autorizado
+PAC-0001,2025-05-02,Hemofilia A,Suministro Factor VIII,14,Archivo Fisico,No,Correcto
+PAC-0002,2025-05-08,Hemofilia B,Suministro Factor IX,21,Archivo Fisico,No,Correcto
+PAC-0003,2025-05-15,Von Willebrand,Terapia Coagulante y DDAVP,9,Digitalizado,Si,Correcto
+PAC-0004,2025-05-22,Hemofilia A,Profilaxis Articular,28,Archivo Fisico,No,Pendiente
+PAC-0005,2025-05-29,Hemofilia B,Atencion Hematologia Especializada,18,Archivo Fisico,No,Correcto
+PAC-0006,2025-06-03,Von Willebrand,Apoyo Psicosocial y Nutricional,35,Archivo Fisico,No,Pendiente
+PAC-0007,2025-06-11,Hemofilia A,Suministro Factor VIII,12,Archivo Fisico,No,Correcto
+PAC-0008,2025-06-19,Hemofilia B,Suministro Factor IX,16,Archivo Fisico,No,Correcto
+PAC-0009,2025-06-25,Von Willebrand,Terapia Coagulante y DDAVP,22,Archivo Fisico,No,Pendiente
+PAC-0010,2025-07-02,Hemofilia A,Fisioterapia y Rehabilitacion,30,Archivo Fisico,No,Correcto
+PAC-0011,2025-07-09,Hemofilia A,Suministro Factor VIII,8,Digitalizado,Si,Correcto
+PAC-0012,2025-07-16,Hemofilia B,Profilaxis Articular,19,Archivo Fisico,No,Correcto
+PAC-0013,2025-07-23,Von Willebrand,Atencion Hematologia Especializada,26,Archivo Fisico,No,Correcto
+PAC-0014,2025-07-30,Hemofilia A,Suministro Factor VIII,15,Archivo Fisico,No,Correcto
+PAC-0015,2025-08-05,Hemofilia B,Suministro Factor IX,42,Archivo Fisico,No,Pendiente
+PAC-0016,2025-08-12,Von Willebrand,Terapia Coagulante y DDAVP,11,Archivo Fisico,No,Correcto
+PAC-0017,2025-08-18,Hemofilia A,Profilaxis Articular,24,Archivo Fisico,No,Correcto
+PAC-0018,2025-08-25,Hemofilia A,Suministro Factor VIII,7,Digitalizado,Si,Correcto
+PAC-0019,2025-09-02,Hemofilia B,Atencion Hematologia Especializada,31,Archivo Fisico,No,Pendiente
+PAC-0020,2025-09-09,Von Willebrand,Apoyo Psicosocial y Nutricional,20,Archivo Fisico,No,Correcto
+PAC-0021,2025-09-16,Hemofilia A,Suministro Factor VIII,13,Archivo Fisico,No,Correcto
+PAC-0022,2025-09-22,Hemofilia B,Suministro Factor IX,17,Archivo Fisico,No,Correcto
+PAC-0023,2025-09-29,Von Willebrand,Terapia Coagulante y DDAVP,25,Archivo Fisico,No,Correcto
+PAC-0024,2025-10-06,Hemofilia A,Fisioterapia y Rehabilitacion,38,Archivo Fisico,No,Pendiente
+PAC-0025,2025-10-14,Hemofilia A,Suministro Factor VIII,10,Digitalizado,Si,Correcto
+PAC-0026,2025-10-21,Hemofilia B,Profilaxis Articular,22,Archivo Fisico,No,Correcto
+PAC-0027,2025-10-28,Von Willebrand,Atencion Hematologia Especializada,15,Archivo Fisico,No,Correcto
+PAC-0028,2025-11-04,Hemofilia A,Suministro Factor VIII,29,Archivo Fisico,No,Correcto
+PAC-0029,2025-11-11,Hemofilia B,Suministro Factor IX,14,Archivo Fisico,No,Correcto
+PAC-0030,2025-11-18,Von Willebrand,Terapia Coagulante y DDAVP,33,Archivo Fisico,No,Pendiente
+PAC-0031,2025-11-25,Hemofilia A,Profilaxis Articular,18,Archivo Fisico,No,Correcto
+PAC-0032,2025-12-02,Hemofilia A,Suministro Factor VIII,12,Archivo Fisico,No,Correcto
+PAC-0033,2025-12-09,Hemofilia B,Atencion Hematologia Especializada,27,Archivo Fisico,No,Correcto
+PAC-0034,2025-12-16,Von Willebrand,Apoyo Psicosocial y Nutricional,21,Archivo Fisico,No,Pendiente
+PAC-0035,2025-12-22,Hemofilia A,Suministro Factor VIII,6,Digitalizado,Si,Correcto
+PAC-0036,2026-01-07,Hemofilia B,Suministro Factor IX,19,Archivo Fisico,No,Correcto
+PAC-0037,2026-01-14,Von Willebrand,Terapia Coagulante y DDAVP,23,Archivo Fisico,No,Correcto
+PAC-0038,2026-01-21,Hemofilia A,Fisioterapia y Rehabilitacion,36,Archivo Fisico,No,Pendiente
+PAC-0039,2026-01-28,Hemofilia A,Suministro Factor VIII,14,Archivo Fisico,No,Correcto
+PAC-0040,2026-02-04,Hemofilia B,Profilaxis Articular,20,Archivo Fisico,No,Correcto
+PAC-0041,2026-02-11,Von Willebrand,Atencion Hematologia Especializada,16,Archivo Fisico,No,Correcto
+PAC-0042,2026-02-17,Hemofilia A,Suministro Factor VIII,31,Archivo Fisico,No,Pendiente
+PAC-0043,2026-02-24,Hemofilia B,Suministro Factor IX,11,Digitalizado,Si,Correcto
+PAC-0044,2026-03-03,Von Willebrand,Terapia Coagulante y DDAVP,27,Archivo Fisico,No,Correcto
+PAC-0045,2026-03-10,Hemofilia A,Profilaxis Articular,15,Archivo Fisico,No,Correcto
+PAC-0046,2026-03-17,Hemofilia A,Suministro Factor VIII,22,Archivo Fisico,No,Correcto
+PAC-0047,2026-03-24,Hemofilia B,Atencion Hematologia Especializada,29,Archivo Fisico,No,Pendiente
+PAC-0048,2026-03-31,Von Willebrand,Apoyo Psicosocial y Nutricional,18,Archivo Fisico,No,Correcto
+PAC-0049,2026-04-07,Hemofilia A,Suministro Factor VIII,9,Digitalizado,Si,Correcto
+PAC-0050,2026-04-14,Hemofilia B,Suministro Factor IX,25,Archivo Fisico,No,Correcto
+PAC-0051,2026-04-21,Von Willebrand,Terapia Coagulante y DDAVP,17,Archivo Fisico,No,Correcto
+PAC-0052,2026-04-28,Hemofilia A,Fisioterapia y Rehabilitacion,34,Archivo Fisico,No,Pendiente
+PAC-0053,2026-05-05,Hemofilia A,Suministro Factor VIII,13,Archivo Fisico,No,Correcto
+PAC-0054,2026-05-12,Hemofilia B,Profilaxis Articular,21,Archivo Fisico,No,Correcto
+PAC-0055,2026-05-19,Von Willebrand,Atencion Hematologia Especializada,32,Archivo Fisico,No,Pendiente
+PAC-0056,2026-05-26,Hemofilia A,Suministro Factor VIII,11,Archivo Fisico,No,Correcto
+PAC-0057,2026-06-02,Hemofilia B,Suministro Factor IX,15,Archivo Fisico,No,Correcto
+PAC-0058,2026-06-09,Von Willebrand,Terapia Coagulante y DDAVP,8,Digitalizado,Si,Correcto
+PAC-0059,2026-06-16,Hemofilia A,Profilaxis Articular,26,Archivo Fisico,No,Correcto
+PAC-0060,2026-06-23,Hemofilia A,Suministro Factor VIII,17,Archivo Fisico,No,Correcto
+PAC-0061,2026-06-30,Hemofilia B,Atencion Hematologia Especializada,39,Archivo Fisico,No,Pendiente
+PAC-0062,2026-07-07,Von Willebrand,Apoyo Psicosocial y Nutricional,23,Archivo Fisico,No,Correcto
+PAC-0063,2026-07-14,Hemofilia A,Suministro Factor VIII,10,Digitalizado,Si,Correcto
+PAC-0064,2026-07-21,Hemofilia B,Suministro Factor IX,28,Archivo Fisico,No,Pendiente
+PAC-0065,2026-07-28,Von Willebrand,Terapia Coagulante y DDAVP,19,Archivo Fisico,No,Correcto
+PAC-0066,2026-08-04,Hemofilia A,Fisioterapia y Rehabilitacion,22,Archivo Fisico,No,Correcto
+PAC-0067,2026-08-11,Hemofilia A,Suministro Factor VIII,14,Archivo Fisico,No,Correcto
+PAC-0068,2026-08-18,Hemofilia B,Profilaxis Articular,30,Archivo Fisico,No,Pendiente
+PAC-0069,2026-08-25,Von Willebrand,Atencion Hematologia Especializada,12,Archivo Fisico,No,Correcto
+PAC-0070,2026-09-01,Hemofilia A,Suministro Factor VIII,16,Archivo Fisico,No,Correcto
+PAC-0071,2026-09-08,Hemofilia B,Suministro Factor IX,20,Archivo Fisico,No,Correcto
+PAC-0072,2026-09-15,Von Willebrand,Terapia Coagulante y DDAVP,24,Archivo Fisico,No,Correcto
+PAC-0073,2026-09-22,Hemofilia A,Profilaxis Articular,7,Digitalizado,Si,Correcto
+PAC-0074,2026-09-28,Hemofilia A,Suministro Factor VIII,18,Archivo Fisico,No,Correcto
+PAC-0075,2026-10-01,Hemofilia B,Atencion Hematologia Especializada,22,Archivo Fisico,No,Pendiente
